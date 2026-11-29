@@ -528,7 +528,7 @@ document.querySelectorAll(".order").forEach(function(btn){
     var name = card.querySelector("b").innerText;
     var price = card.querySelector("p").innerText;
     var qty = btn.dataset.qty ? parseInt(btn.dataset.qty) : 1;
-    if (!sendOrderToSheet(name, price, qty)) return;
+   goToOrder(name, qty); return;
     var orders = JSON.parse(localStorage.getItem('myOrders')||'[]');
     orders.push({name: name + " x " + qty, price: price, date: new Date().toLocaleString()});
     localStorage.setItem('myOrders', JSON.stringify(orders));
@@ -551,7 +551,8 @@ function clearMyOrders(){
 
 // Feed order buttons
 function orderNow(name, price){
-  var btn = event.target;
+ var btn = event.target;
+goToOrder(btn.closest('.feed').querySelector('b').textContent.trim(), parseInt(btn.dataset.qty || 1)); return;
   var qty = btn.dataset.qty ? parseInt(btn.dataset.qty) : 1;
   var total = price * qty;
   var msg = "Hello Novena, nataka " + name + " x " + qty + " = KES " + total.toLocaleString();
@@ -634,6 +635,17 @@ function submitOrder(e){
   e.target.reset();
 }
 
+// Order buttons: open the order form with the product and quantity already filled in (no pop-ups)
+function goToOrder(productName, qty){
+  show('contact');
+  var sel = document.getElementById('o-product');
+  sel.value = productName;
+  document.getElementById('o-qty').value = qty || 1;
+  setTimeout(function(){
+    document.getElementById('orderForm').scrollIntoView({behavior: 'smooth', block: 'start'});
+    document.getElementById('o-name').focus();
+  }, 50);
+}
 // Menu "Order" link: open the Contact page and scroll to the order form
 function showOrder(){
   show('contact');
