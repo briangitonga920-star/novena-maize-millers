@@ -1,7 +1,7 @@
 // Novena Maize Millers - prices from the Google Sheet "Novena Price List".
 // 1. Paste the published CSV link of your sheet between the quotes below (see the setup steps).
 // 2. Leave it empty to show the prices already typed on the page.
-var PRICE_CSV_URL = "";
+var PRICE_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSAKWTZZ6y0Eq2N-pHg5HW_0vICdajJDBD8LCAxWbbu6afjGQxRfXVMOXQ0TIatUQ/pub?gid=1086805484&single=true&output=csv";
 
 (function(){
   var PRICES = null; // product key -> price, built from the sheet
