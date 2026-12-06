@@ -9,6 +9,13 @@
 <meta property="og:description" content="Grade 1 maize meal and quality animal feeds, milled fresh in Meru County. Order on WhatsApp.">
 <meta property="og:type" content="website">
 <link rel="icon" href="logo.jpg">
+ <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1f5c2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Novena">
+<link rel="canonical" href="https://novenamillers.co.ke/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
@@ -138,12 +145,16 @@ footer h4{font:600 11px Inter,Arial,sans-serif;letter-spacing:.2em;text-transfor
 .lb-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
 .lb-x{width:auto;padding:0 6px;background:none;color:var(--ink);font-size:30px;line-height:1;border:0;cursor:pointer}
 .lb-x:hover{background:none;color:var(--accent)}
+:focus-visible{outline:3px solid #c99a3b;outline-offset:2px}
+.to-top{position:fixed;right:20px;bottom:92px;z-index:250;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);display:none}
+.to-top.show{display:block}
 @media(max-width:900px){.hero,.split{grid-template-columns:1fr}.hero{padding:40px 24px}.badge{left:12px}.pillars,.trust .wrap{grid-template-columns:1fr}.trust .wrap div{border-left:0;border-top:1px solid #3a3a37}.trust .wrap div:first-child{border-top:0}.products,.feed-grid{grid-template-columns:repeat(2,1fr)}.foot{grid-template-columns:1fr 1fr}.sec{padding:60px 24px}}
 @media(max-width:560px){.products,.feed-grid{grid-template-columns:1fr}.foot{grid-template-columns:1fr}.loc{padding:28px}nav{gap:12px 16px}}
 </style>
 </head>
 <body>
 
+<noscript><p style="padding:16px;text-align:center">Please turn on JavaScript in your browser to see the prices and place orders.</p></noscript>
 <div class="topbar"><span>📍 Behind Shell, Iriene - Meru County</span><a href="tel:+254793308004">📞 0793 308 004</a></div>
 
 <header class="site-head"><div class="bar">
@@ -215,7 +226,7 @@ Explore our Products page to discover our full range of maize flour and animal f
 <div class="sec-head"><div><p class="eyebrow">FEATURED PRODUCTS</p><h2 style="margin-top:10px">Our Essentials</h2></div><a class="btn" onclick="show('prices')">All Prices →</a></div>
 <div class="products">
 <div class="item" onclick="show('prices')"><img src="rosa-5kg.jpg" alt="Rosa maize meal 5kg"><b>Rosa - 5kg</b><span>KES 325</span></div>
-<div class="item" onclick="show('prices')"><img src="rosa-stock.jpg" alt="Rosa maize meal stock"><b>Rosa - 1 Bale</b><span>KES 1,260</span></div>
+<div class="item" onclick="show('prices')"><img src="rosa-stock.jpg" alt="Rosa maize meal stock"><b>Rosa - 1 Bale</b><span>KES 1,660</span></div>
 <div class="item" onclick="show('feeds')"><img src="feeds-poster.jpg" alt="Novena animal feeds"><b>Layers Mash - 70kg</b><span>KES 2,900</span></div>
 <div class="item" onclick="show('feeds')"><img src="delivery.jpg" alt="Novena delivery"><b>Dairy Meal - 70kg</b><span>KES 3,000</span></div>
 </div>
@@ -225,9 +236,9 @@ Explore our Products page to discover our full range of maize flour and animal f
 <p class="eyebrow">SIMPLE ORDERING</p>
 <h2 style="margin:12px 0 44px">How to Order</h2>
 <div class="pillars">
-<div><span class="n">01</span><h3>Choose</h3><p>Browse the Prices page and pick your Rosacorn or animal feed.</p></div>
-<div><span class="n">02</span><h3>Message us</h3><p>Tap Order on WhatsApp, then enter your name, phone number and location.</p></div>
-<div><span class="n">03</span><h3>Confirm</h3><p>Send the message on WhatsApp and we confirm your order with you.</p></div>
+<div><span class="n">01</span><h3>Choose</h3><p>Go to Prices and tap Order on the product you want.</p></div>
+<div><span class="n">02</span><h3>Message us</h3><p>The order form opens with your product chosen. Enter your name, phone number and location.</p></div>
+<div><span class="n">03</span><h3>Confirm</h3><p>Tap Send. Your order opens in WhatsApp, and we confirm it with you.</p></div>
 </div>
 <div class="btns" style="margin-top:40px"><a class="btn dark" onclick="show('prices')">View Prices →</a></div>
 </div></section>
@@ -437,6 +448,11 @@ Explore our Products page to discover our full range of maize flour and animal f
 <p style="color:var(--muted);font-size:13px;margin-top:18px">Reviews zako zitaonekana hapa baada ya kuzithibitisha</p>
 </div></section>
 
+<section class="wrap" id="privacy" style="padding-top:40px">
+<p class="eyebrow">Privacy</p>
+<h2 style="margin:12px 0 16px">How we use your details</h2>
+<p style="color:var(--muted);max-width:760px">We only ask for your name, phone number and location so we can deliver or confirm your order. Your order goes to us on WhatsApp and is saved in our order record. We do not sell or share your details with anyone else. To ask about your details, call 0793 308 004.</p>
+</section>
 <footer>
 <div class="foot">
 <div><b style="font:600 22px 'Cormorant Garamond',Georgia,serif;letter-spacing:.2em;color:#fff">NOVENA</b><p style="margin-top:12px;font-size:14px">Novena Maize Millers<br>Behind Shell Petrol Station,<br>Iriene Area, Maua Town, Meru County</p></div>
@@ -444,9 +460,10 @@ Explore our Products page to discover our full range of maize flour and animal f
 <div><h4>Company</h4><a onclick="show('home')">Home</a><a onclick="show('about')">About</a><a onclick="show('gallery')">Gallery</a><a onclick="show('location')">Location</a><a onclick="show('contact')">Contact</a></div>
 <div><h4>Reach Us</h4><a href="tel:+254793308004">Calls: 0793 308 004</a><a href="https://wa.me/254720220892">WhatsApp: 0720 220 892</a><a href="mailto:novenamaizemillers@gmail.com">novenamaizemillers@gmail.com</a><a href="mailto:cymumu7@gmail.com">cymumu7@gmail.com</a></div>
 </div>
-<div class="copy"><span>© 2026 NOVENA MAIZE MILLERS</span></div>
+<div class="copy"><span>© 2026 NOVENA MAIZE MILLERS</span><a href="#privacy">Privacy</a></div>
 </footer>
 
+<button type="button" class="to-top" id="toTop" aria-label="Back to top">↑</button>
 <a class="wa-float" href="https://wa.me/254720220892?text=Hello%20Novena%2C%20I%20want%20to%20order" aria-label="Chat with Novena Maize Millers on WhatsApp">💬</a>
 <button class="fab" id="btnMyOrders" hidden onclick="showMyOrders()"style="bottom:20px;background:var(--ink)">📦 My Orders</button>
 <button class="fab" id="btnClearOrders" hidden onclick="clearMyOrders()" style="bottom:70px;background:#8a2a2a">🗑️ Clear Orders</button>
@@ -737,6 +754,9 @@ function updateOrderButtons(){
 }
 updateOrderButtons();
 document.addEventListener('click', function(){ setTimeout(updateOrderButtons, 0); });
+var toTop = document.getElementById('toTop');
+window.addEventListener('scroll', function(){ toTop.classList.toggle('show', window.scrollY > 600); });
+toTop.addEventListener('click', function(){ window.scrollTo({top: 0, behavior: 'smooth'}); });
 // Links that use onclick (no href) can be reached with Tab and opened with Enter
 document.querySelectorAll('a[onclick]:not([href])').forEach(a => {
   a.tabIndex = 0;
@@ -745,5 +765,10 @@ document.querySelectorAll('a[onclick]:not([href])').forEach(a => {
 });
 </script>
 <script src="prices.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+}
+</script>
 </body>
 </html>
